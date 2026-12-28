@@ -15,8 +15,4 @@ Example:
 
 # `--false-start`
 
-No TLS backend currently supports this feature.
-
-Use false start during the TLS handshake. False start is a mode where a TLS
-client starts sending application data before verifying the server's Finished
-message, thus saving a round trip when performing a full handshake.
+Deprecated option since 8.15.0. No TLS backend supports this feature anymore.
