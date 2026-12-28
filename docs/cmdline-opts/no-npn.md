@@ -19,8 +19,4 @@ Example:
 
 # `--no-npn`
 
-curl never uses NPN, this option has no effect (added in 7.86.0).
-
-Disable the NPN TLS extension. NPN is enabled by default if libcurl was built
-with an SSL library that supports NPN. NPN is used by a libcurl that supports
-HTTP/2 to negotiate HTTP/2 support with the server during https sessions.
+curl never uses NPN. This option has had no effect since 7.86.0.
