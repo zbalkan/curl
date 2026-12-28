@@ -70,7 +70,8 @@ Get a webpage and store in a local file with a specific name:
     curl -o thatpage.html https://www.example.com/
 
 Get a webpage and store in a local file, make the local file get the name of
-the remote document (if no filename part is specified in the URL, this fails):
+the remote document. If no filename part is specified in the URL, curl uses
+the last directory part or `curl_response` if that is also missing:
 
     curl -O https://www.example.com/index.html
 
