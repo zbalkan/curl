@@ -355,13 +355,6 @@ credentials without the app having to pass them on.
 libcurl was built with thread-safety support (Atomic or SRWLOCK) to protect
 curl initialization. (Added in 7.84.0) See libcurl-thread(3)
 
-## `TLS-SRP`
-
-*features* mask bit: CURL_VERSION_TLSAUTH_SRP
-
-libcurl was built with support for TLS-SRP (in one or more of the built-in TLS
-backends).
-
 ## `Unicode`
 
 *features* mask bit: CURL_VERSION_UNICODE
@@ -407,6 +400,13 @@ supports HTTP GSS-Negotiate. Deprecated.
 *features* mask bit: CURL_VERSION_KERBEROS4
 
 supports Kerberos V4 (when using FTP). Legacy bit. Deprecated since 7.33.0.
+
+## no name
+
+*features* mask bit: CURL_VERSION_TLSAUTH_SRP
+
+libcurl was built with support for TLS-SRP (in one or more of the built-in TLS
+backends). Always 0 since 8.22.0. Deprecated.
 
 # %PROTOCOLS%
 
